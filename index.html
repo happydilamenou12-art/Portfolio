@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Caroline Dilamenou - Community Manager & Fondatrice de Happy Beauty à Dakar.">
+    <title>Caroline Dilamenou | Community Manager & Communication</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Police Serif élégante pour les titres et Sans-Serif moderne pour le corps -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAV BAR -->
+    <header id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo-brand">
+                <span class="logo-seal">HB</span>
+                <span class="logo-text">Caroline D.</span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero">01. Accueil</a>
+                <a href="#about">02. À Propos</a>
+                <a href="#skills">03. Compétences</a>
+                <a href="#projects">04. Réalisations</a>
+                <a href="#journey">05. Carnet 7S</a>
+                <a href="#contact" class="nav-btn">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 1: HERO -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-text-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span> Fondatrice de Happy Beauty
+                    </div>
+                    <h1>Caroline Dilamenou</h1>
+                    <div class="typewriter-container">
+                        <span class="static-prefix">Je suis </span>
+                        <span id="typewriter" class="typewriter-text"></span>
+                        <span class="cursor">|</span>
+                    </div>
+                    <p class="hero-description">
+                        Créative et polyvalente, je conçois et déploie des stratégies de communication adaptées pour valoriser l'image et les messages de votre entreprise avec impact et cohérence.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Voir mes réalisations</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Me contacter</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-frame">
+                            <!-- Remplacez "votre-photo.jpg" par le nom de votre fichier image -->
+                            <img src="profilhappy.png" alt="Caroline Dilamenou" class="profile-img">
+                        </div>
+                        <div class="experience-stamp">
+                            <svg class="stamp-svg" viewBox="0 0 100 100">
+                                <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/>
+                                <text font-size="9.5" fill="#2E8B57" font-weight="bold" letter-spacing="1.5">
+                                    <textPath href="#circlePath">COMMUNITY MANAGER • HAPPY BEAUTY •</textPath>
+                                </text>
+                            </svg>
+                            <div class="stamp-center">✦</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: À PROPOS -->
+        <section id="about" class="section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-num">01</span>
+                    <h2>À Propos de Moi</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <p class="lead-text">
+                            Diplômée en Sciences de l'Information et de la Communication, j'allie la rigueur journalistique à la créativité du marketing digital.
+                        </p>
+                        <p>
+                            Passionnée par l'univers de la beauté et les dynamiques communautaires sur les réseaux sociaux, j'ai fondé **Happy Beauty** et me consacre à accompagner les marques et organisations dans le déploiement de stratégies digitales performantes, humaines et engageantes.
+                        </p>
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                <span><strong>Localisation :</strong> Sacré Cœur 3, Dakar (Sénégal)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                                <span><strong>Disponibilité :</strong> Immédiate (CDD, CDI, Freelance)</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                                <span><strong>Formation :</strong> Licence Pro Info-Com & Formation CM 7S</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: COMPÉTENCES -->
+        <section id="skills" class="section-padding bg-light scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-num">02</span>
+                    <h2>Mes Compétences</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <h3>Community Management</h3>
+                        <p>Animation de communauté, création de plannings éditoriaux, modération et engagement d'audience.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+                        </div>
+                        <h3>Rédaction & Content Strategy</h3>
+                        <p>Rédaction web, newsletters, communiqués de presse et relecture pour maintenir une image de marque forte.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        </div>
+                        <h3>Social Media Strategy</h3>
+                        <p>Élaboration et déploiement de stratégies adaptées aux plateformes Instagram, Facebook et réseaux pros.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path><line x1="4" y1="22" x2="4" y2="15"></line></svg>
+                        </div>
+                        <h3>Relations Presse & Événements</h3>
+                        <p>Organisation d'événements, gestion des relations presse et valorisation de l'image de marque.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <h3>Relation Client & Prospect</h3>
+                        <p>Excellence du sens relationnel, prise en charge client et prospection acquises en environnement exigeant.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                        </div>
+                        <h3>Outils & Bureautique</h3>
+                        <p>Maîtrise de la suite Office (Word, Excel, PowerPoint), création visuelle et bureautique avancée.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: RÉALISATIONS -->
+        <section id="projects" class="section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-num">03</span>
+                    <h2>Mes Réalisations</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="projects-grid">
+                    
+                    <article class="project-card">
+                        <div class="project-banner">
+                            <div class="project-tag">Branding & Beauty</div>
+                            <span class="project-number">01</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Happy Beauty</h3>
+                            <p>Lancement et développement d'une marque dédiée à la beauté et au bien-être. Élaboration de l'identité visuelle, stratégie de contenu pour les réseaux sociaux et gestion de la relation client.</p>
+                            <div class="project-tech">
+                                <span>Branding</span>
+                                <span>Social Media</span>
+                                <span>Instagram Strategy</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-banner">
+                            <div class="project-tag">Community Management</div>
+                            <span class="project-number">02</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Stratégie Digitale - Église BETHEL Dakar</h3>
+                            <p>Élaboration et déploiement complet des stratégies de communication digitale. Création et révision de visuels et de textes d'engagement pour les canaux internes et externes.</p>
+                            <div class="project-tech">
+                                <span>Community Management</span>
+                                <span>Rédaction</span>
+                                <span>Social Content</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-banner">
+                            <div class="project-tag">Presse & Médias</div>
+                            <span class="project-number">03</span>
+                        </div>
+                        <div class="project-body">
+                            <h3>Rédaction Web - Gabon Mail Info</h3>
+                            <p>Couverture de sujets d'actualité, rédaction d'articles structurés et relecture éditoriale complète pour garantir la qualité de l'information publiée.</p>
+                            <div class="project-tech">
+                                <span>Journalisme</span>
+                                <span>Rédaction Web</span>
+                                <span>Relecture</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: CARNET DE FORMATION (7 SEMAINES) -->
+        <section id="journey" class="section-padding bg-light scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-num">04</span>
+                    <h2>Carnet de Formation (7 Semaines)</h2>
+                    <div class="header-line"></div>
+                </div>
+                <p class="section-intro">Retracez mon parcours intensif de spécialisation en Community Management & Stratégie Digitale.</p>
+                
+                <div class="journal-timeline">
+                    
+                    <div class="journal-entry">
+                        <div class="entry-meta">
+                            <span class="week-pill">S01</span>
+                            <span class="entry-date">Semaine 1</span>
+                        </div>
+                        <div class="entry-content">
+                            <h4>Fondations du Community Management & Personas</h4>
+                            <p>Compréhension approfondie de l'écosystème social media, définition des cibles prioritaires et création des personas de marque.</p>
+                        </div>
+                    </div>
+
+                    <div class="journal-entry">
+                        <div class="entry-meta">
+                            <span class="week-pill">S02</span>
+                            <span class="entry-date">Semaine 2</span>
+                        </div>
+                        <div class="entry-content">
+                            <h4>Stratégie de Contenu & Ligne Éditoriale</h4>
+                            <p>Conception de charte éditoriale, choix du ton de voix et planification du calendrier de publication mensuel.</p>
+                        </div>
+                    </div>
+
+                    <div class="journal-entry">
+                        <div class="entry-meta">
+                            <span class="week-pill">S03</span>
+                            <span class="entry-date">Semaine 3</span>
+                        </div>
+                        <div class="entry-content">
+                            <h4>Création Visuelle & Copywriting</h4>
+                            <p>Maîtrise des techniques de rédaction persuasive (copywriting) et création de supports visuels engageants.</p>
+                        </div>
+                    </div>
+
+                    <div class="journal-entry">
+                        <div class="entry-meta">
+                            <span class="week-pill">S04</span>
+                            <span class="entry-date">Semaine 4</span>
+                        </div>
+                        <div class="entry-content">
+                            <h4>Modération, Interaction & Gestion de Crise</h4>
+                            <p>Techniques d'animation de communauté, gestion des retours clients et protocoles de réponses aux commentaires sensibles.</p>
+                        </div>
+                    </div>
+
+                    <div class="journal-entry">
+                        <div class="entry-meta">
+                            <span class="week-pill">S05</span>
+                            <span class="entry-date">Semaine 5</span>
+                        </div>
+                        <div class="entry-content">
+                            <h4>Social Ads & Campagnes Sponsorisées</h4>
+                            <p>Initiation à la paramétrisation des campagnes publicitaires et au ciblage d'audience sur Meta Business Suite.</p>
+                        </div>
+                    </div>
+
+                    <div class="journal-entry">
+                        <div class="entry-meta">
+                            <span class="week-pill">S06</span>
+                            <span class="entry-date">Semaine 6</span>
+                        </div>
+                        <div class="entry-content">
+                            <h4>Analyse des Performances & KPI</h4>
+                            <p>Mesure de l'engagement, suivi du taux de conversion, analyse du Reach et reporting pour optimisation.</p>
+                        </div>
+                    </div>
+
+                    <div class="journal-entry">
+                        <div class="entry-meta">
+                            <span class="week-pill">S07</span>
+                            <span class="entry-date">Semaine 7</span>
+                        </div>
+                        <div class="entry-content">
+                            <h4>Soutenance, Portfolio & Lancement Pro</h4>
+                            <p>Finalisation du projet stratégique global, presentation devant jury et mise en valeur du portfolio professionnel.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: CONTACT -->
+        <section id="contact" class="section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-num">05</span>
+                    <h2>Travaillons Ensemble</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="contact-wrapper">
+                    <div class="contact-info-card">
+                        <h3>Prête pour de nouveaux défis</h3>
+                        <p>Un projet à lancer ? Besoin de dynamiser votre présence sur les réseaux sociaux ? Contactez-moi directement !</p>
+                        
+                        <div class="contact-links">
+                            <a href="tel:+221781765391" class="contact-item">
+                                <div class="contact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <span>+221 78 176 53 91</span>
+                            </a>
+
+                            <a href="mailto:carolinedilamenou012@gmail.com" class="contact-item">
+                                <div class="contact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <span>carolinedilamenou012@gmail.com</span>
+                            </a>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <span>Sacré Cœur 3, Dakar (Sénégal)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Votre Nom & Prénom</label>
+                            <input type="text" id="name" required placeholder="Ex: Aïcha Diallo">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Votre Email</label>
+                            <input type="email" id="email" required placeholder="Ex: aicha@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet de votre message</label>
+                            <input type="text" id="subject" required placeholder="Ex: Proposition de mission Community Management">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" required placeholder="Décrivez votre besoin..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Envoyer le message</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="currentYear"></span> Caroline Dilamenou. Tous droits réservés.</p>
+            <a href="#hero" class="back-to-top" aria-label="Retour en haut de page">
+                <span>Haut de page</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
